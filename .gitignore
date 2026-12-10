@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+data/*.db
+data/*.parquet
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+data/spark_out/
